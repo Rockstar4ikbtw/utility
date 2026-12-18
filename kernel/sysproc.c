@@ -110,3 +110,10 @@ sys_uptime(void)
   release(&tickslock);
   return xticks;
 }
+
+uint64
+sys_date(void)
+{
+  uint64 base = 1766016000ULL;
+  return base + ticks / 10 + 3 * 3600;
+}
