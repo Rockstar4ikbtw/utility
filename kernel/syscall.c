@@ -131,7 +131,7 @@ static uint64 (*syscalls[])(void) = {
   [SYS_mkdir]   = sys_mkdir,
   [SYS_close]   = sys_close,
   [SYS_sync]    = sys_sync,
-  [SYS_date]   = sys_datee,
+  [SYS_datee]   = sys_datee,
   // clang-format on
 };
 

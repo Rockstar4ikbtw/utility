@@ -112,8 +112,8 @@ sys_uptime(void)
 }
 
 uint64
-sys_date(void)
+sys_datee(void)
 {
-  uint64 base = 1766016000ULL;
-  return base + ticks / 10 + 3 * 3600;
+    uint64 base = 1766016000ULL;
+    return base + ticks / 10 + 3 * 3600;
 }
