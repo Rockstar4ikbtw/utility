@@ -12,7 +12,7 @@ pad(int n)
 int
 main(void)
 {
-  long t = date();
+  long t = datee();
 
   int sec = t % 60;
   t /= 60;
